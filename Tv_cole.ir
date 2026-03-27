@@ -1,0 +1,62 @@
+Filetype: IR signals file
+Version: 1
+# 
+name: Power
+type: parsed
+protocol: NEC
+address: F7 00 00 00
+command: D7 00 00 00
+# 
+name: X
+type: parsed
+protocol: NEC
+address: F7 00 00 00
+command: 83 00 00 00
+# 
+name: _
+type: parsed
+protocol: NEC
+address: F7 00 00 00
+command: 86 00 00 00
+# 
+name: Mute
+type: parsed
+protocol: NEC
+address: F7 00 00 00
+command: DF 00 00 00
+# 
+name: Home
+type: parsed
+protocol: NEC
+address: F7 00 00 00
+command: D1 00 00 00
+# 
+name: Up
+type: parsed
+protocol: NEC
+address: F7 00 00 00
+command: 92 00 00 00
+# 
+name: Down
+type: parsed
+protocol: NEC
+address: F7 00 00 00
+command: D8 00 00 00
+# 
+name: Left
+type: parsed
+protocol: NEC
+address: F7 00 00 00
+command: 97 00 00 00
+# 
+name: Right
+type: parsed
+protocol: NEC
+address: F7 00 00 00
+command: 9F 00 00 00
+# 
+name: Ok
+type: parsed
+protocol: NEC
+address: F7 00 00 00
+command: 9B 00 00 00
